@@ -105,7 +105,11 @@ I'm actively building out my public portfolio. Here's what's lined up next:
 <div align="center">
 
 <a href="https://github.com/abhinavshanoj">
-  <img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-abhinavshanoj-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub abhinavshanoj" />
+</a>
+&nbsp;&nbsp;
+<a href="https://www.instagram.com/_abhhxiii._/">
+  <img src="https://img.shields.io/badge/Instagram-%40__abhhxiii.__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @_abhhxiii._" />
 </a>
 
 <br/><br/>
