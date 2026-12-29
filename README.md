@@ -27,10 +27,12 @@
 
 ## 👋 About Me
 
-I'm **Abhinav Shanoj**, a student passionate about **Artificial Intelligence, Machine Learning, and Data Science**. I enjoy breaking down complex problems, exploring datasets, and turning concepts into hands-on projects while strengthening my programming fundamentals.
+I'm **Abhinav Shanoj**, a student at **TKM College of Engineering, Kollam, Kerala**, passionate about **Artificial Intelligence, Machine Learning, and Data Science**. I enjoy breaking down complex problems, exploring datasets, and turning concepts into hands-on projects while strengthening my programming fundamentals.
 
 ```python
 abhinav = {
+    "college": "TKM College of Engineering, Kollam, Kerala",
+    "location": "Kollam, Kerala, India",
     "focus": ["Artificial Intelligence", "Machine Learning", "Data Science"],
     "currently_learning": ["Python", "Statistics", "Data Analysis", "Core ML"],
     "interests": ["Supervised & Unsupervised Learning", "Deep Learning", "Applied AI"],
